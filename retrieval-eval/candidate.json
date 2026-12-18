@@ -1,0 +1,4 @@
+[
+  {"query":"recover a forgotten password","relevant":["reset"],"ranked":["reset","login"]},
+  {"query":"download a receipt","relevant":["billing"],"ranked":["billing","orders"]}
+]

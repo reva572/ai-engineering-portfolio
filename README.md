@@ -1,0 +1,7 @@
+# AI engineering portfolio
+
+Small, reproducible experiments in applied AI engineering.
+
+| Project | Engineering question |
+| --- | --- |
+| [Retrieval evaluation](retrieval-eval/) | Can two search systems have the same hit rate while ranking the right document differently? |
