@@ -7,3 +7,4 @@ Small, reproducible experiments in applied AI engineering.
 | [Retrieval evaluation](retrieval-eval/) | Can two search systems have the same hit rate while ranking the right document differently? |
 | [Train/evaluation split audit](split-audit/) | Which evaluation records also appear in training data after text normalization? |
 | [Support ticket router](ticket-router/) | When should an inbox assign a team or ask a person to review a message? |
+| [SMS spam filter](spam-filter/) | How can word counts help classify a message and explain the prediction? |
