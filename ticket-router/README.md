@@ -6,7 +6,7 @@ From this folder, try:
 
 ```sh
 python3 router.py "I was charged twice"
-python3 router.py "My invoice and password"
+python3 router.py "download invoice reset password"
 python3 -m unittest -v
 ```
 

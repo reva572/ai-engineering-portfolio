@@ -9,7 +9,7 @@ class RoutingTests(unittest.TestCase):
             ("Please reset my password", "Accounts"),
             ("Track my parcel", "Shipping"),
             ("Do you sell umbrellas?", "Human review"),
-            ("My invoice and password", "Human review"),
+            ("download invoice reset password", "Human review"),
             ("", "Human review"),
         ]:
             with self.subTest(text=text):
