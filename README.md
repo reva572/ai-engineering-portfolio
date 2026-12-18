@@ -9,3 +9,4 @@ Small, reproducible experiments in applied AI engineering.
 | [Support ticket router](ticket-router/) | When should an inbox assign a team or ask a person to review a message? |
 | [SMS spam filter](spam-filter/) | How can word counts help classify a message and explain the prediction? |
 | [Movie recommender](movie-recommender/) | Which movie shares the most genres with a favorite, and why? |
+| [Answer regression checker](answer-regression/) | Which answers changed when the overall accuracy stayed the same? |

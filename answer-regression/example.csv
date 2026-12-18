@@ -1,0 +1,5 @@
+question,expected,baseline,candidate
+What is 7 times 8?,56,54,56
+Which planet is closest to the Sun?,Mercury,Mercury,Venus
+What is the chemical symbol for gold?,Au,Au,Au
+How many sides does a hexagon have?,6,6,6
