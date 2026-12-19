@@ -12,3 +12,4 @@ Small, reproducible experiments in applied AI engineering.
 | [Answer regression checker](answer-regression/) | Which answers changed when the overall accuracy stayed the same? |
 | [Café order forecast](cafe-forecast/) | How well do yesterday and last week predict demand for tomorrow? |
 | [Model selector](model-selector/) | Which model meets accuracy and latency requirements at the lowest cost? |
+| [Support topic drift monitor](topic-drift/) | How much has the mix of incoming questions changed? |
