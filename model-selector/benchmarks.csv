@@ -1,0 +1,4 @@
+model,accuracy_pct,p95_ms,usd_per_1000_requests
+Swift,88,140,0.35
+Steady,92,380,0.85
+Deep,96,740,2.10

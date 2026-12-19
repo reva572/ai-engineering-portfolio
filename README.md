@@ -11,3 +11,4 @@ Small, reproducible experiments in applied AI engineering.
 | [Movie recommender](movie-recommender/) | Which movie shares the most genres with a favorite, and why? |
 | [Answer regression checker](answer-regression/) | Which answers changed when the overall accuracy stayed the same? |
 | [Café order forecast](cafe-forecast/) | How well do yesterday and last week predict demand for tomorrow? |
+| [Model selector](model-selector/) | Which model meets accuracy and latency requirements at the lowest cost? |
