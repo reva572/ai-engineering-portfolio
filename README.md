@@ -13,3 +13,7 @@ Small, reproducible experiments in applied AI engineering.
 | [Café order forecast](cafe-forecast/) | How well do yesterday and last week predict demand for tomorrow? |
 | [Model selector](model-selector/) | Which model meets accuracy and latency requirements at the lowest cost? |
 | [Support topic drift monitor](topic-drift/) | How much has the mix of incoming questions changed? |
+
+## Standalone projects
+
+[Label Review Desk](https://github.com/reva572/label-review-desk) turns uncertain classifier predictions into a persistent review queue and exports corrected labels.
