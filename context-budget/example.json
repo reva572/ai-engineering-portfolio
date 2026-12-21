@@ -1,0 +1,5 @@
+{
+  "question": "Can a discounted purchase be returned after 14 days?",
+  "required": ["returns", "sale-exception"],
+  "ranked_chunks": [["returns", 50], ["general-faq", 40], ["sale-exception", 35]]
+}

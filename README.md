@@ -14,6 +14,7 @@ Small, reproducible experiments in applied AI engineering.
 | [Model selector](model-selector/) | Which model meets accuracy and latency requirements at the lowest cost? |
 | [Support topic drift monitor](topic-drift/) | How much has the mix of incoming questions changed? |
 | [Probability calibration check](confidence-calibration/) | How often do high-probability predictions come true? |
+| [Context budget checker](context-budget/) | Which evidence survives the model input budget? |
 
 ## Standalone projects
 
