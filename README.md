@@ -15,6 +15,7 @@ Small, reproducible experiments in applied AI engineering.
 | [Support topic drift monitor](topic-drift/) | How much has the mix of incoming questions changed? |
 | [Probability calibration check](confidence-calibration/) | How often do high-probability predictions come true? |
 | [Context budget checker](context-budget/) | Which evidence survives the model input budget? |
+| [Inference batch padding](batch-padding/) | How much padding does ordering by token length save? |
 
 ## Standalone projects
 
