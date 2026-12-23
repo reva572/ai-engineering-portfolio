@@ -16,6 +16,7 @@ Small, reproducible experiments in applied AI engineering.
 | [Probability calibration check](confidence-calibration/) | How often do high-probability predictions come true? |
 | [Context budget checker](context-budget/) | Which evidence survives the model input budget? |
 | [Inference batch padding](batch-padding/) | How much padding does ordering by token length save? |
+| [Transcript error audit](transcript-audit/) | Which words changed in a speech transcript? |
 
 ## Standalone projects
 
