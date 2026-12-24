@@ -17,6 +17,7 @@ Small, reproducible experiments in applied AI engineering.
 | [Context budget checker](context-budget/) | Which evidence survives the model input budget? |
 | [Inference batch padding](batch-padding/) | How much padding does ordering by token length save? |
 | [Transcript error audit](transcript-audit/) | Which words changed in a speech transcript? |
+| [Inference cache replay](cache-replay/) | How many model calls does each cache size save? |
 
 ## Standalone projects
 
