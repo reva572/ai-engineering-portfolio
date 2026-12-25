@@ -18,6 +18,7 @@ Small, reproducible experiments in applied AI engineering.
 | [Inference batch padding](batch-padding/) | How much padding does ordering by token length save? |
 | [Transcript error audit](transcript-audit/) | Which words changed in a speech transcript? |
 | [Inference cache replay](cache-replay/) | How many model calls does each cache size save? |
+| [Label agreement audit](label-agreement/) | Which training labels do reviewers disagree on? |
 
 ## Standalone projects
 
