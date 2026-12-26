@@ -19,6 +19,7 @@ Small, reproducible experiments in applied AI engineering.
 | [Transcript error audit](transcript-audit/) | Which words changed in a speech transcript? |
 | [Inference cache replay](cache-replay/) | How many model calls does each cache size save? |
 | [Label agreement audit](label-agreement/) | Which training labels do reviewers disagree on? |
+| [Streaming response timing](stream-replay/) | Which assistant starts sooner, and which finishes sooner? |
 
 ## Standalone projects
 

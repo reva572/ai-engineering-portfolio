@@ -1,0 +1,4 @@
+{
+  "Early start": [{"ms":25,"text":""},{"ms":80,"text":"Order"},{"ms":730,"text":" received."},{"ms":750,"text":" "}],
+  "Fast finish": [{"ms":20,"text":" "},{"ms":230,"text":"Order"},{"ms":410,"text":" received."}]
+}
